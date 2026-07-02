@@ -1,0 +1,106 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Булочке</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <main class="card">
+    <header class="intro">
+      <p class="eyebrow">С Днем Рождения!</p>
+      <h1>Для самого любимого человека</h1>
+    </header>
+
+    <section class="memory">
+      <img src="photos/1.png">
+      <p>Ты вошла в мою жизнь, распахнув дверь не рукою, но дерзновенным шагом, и вместе с тобою в неё хлынули краски, свет и тихое очарование</p>
+    </section>
+
+    <section class="memory">
+      <img src="photos/2.png">
+      <p>Пусть вдохновение не покидает тебя, а прекрасные картины, что рождаются из-под твоей руки, становятся всё светлее, глубже и волшебнее</p>
+    </section>
+
+    <section class="memory">
+      <img src="photos/3.png">
+      <p>Улыбайся чаще, ибо улыбка твоя способна украсить самый пасмурный день</p>
+    </section>
+
+    <section class="memory">
+      <img src="photos/4.png">
+      <p>Верь в себя, милая, тебе подвластно куда больше, чем ты порою думаешь</p>
+    </section>
+
+    <section class="memory">
+      <img src="photos/5.png">
+      <p>В целом свете не сыскать таких слов, коими я мог бы достойно поведать о чувствах моих к тебе.
+Они слишком глубоки для простой речи, слишком нежны для громких признаний и слишком истинны, чтобы вместиться в строки.</p>
+    </section>
+
+    <section class="quiz" id="quiz">
+      <div class="quiz-screen is-active" data-question="0">
+        <p class="eyebrow">Серьезные вопросы</p>
+        <h2>Что мне в тебе нравиться?</h2>
+        <div class="answers">
+          <button type="button" class="answer">Лицо</button>
+          <button type="button" class="answer answer-hint" data-correct="true">Я люблю тебя всю с пяточек до головы</button>
+          <button type="button" class="answer">Юмор</button>
+          <button type="button" class="answer">Характер</button>
+        </div>
+      </div>
+
+      <div class="quiz-screen" data-question="1">
+        <p class="eyebrow">Серьезные вопросы</p>
+        <h2>Какой фразой ты меня покарила?</h2>
+        <div class="answers">
+          <button type="button" class="answer">Я в душ</button>
+          <button type="button" class="answer">Я играю в гачи</button>
+          <button type="button" class="answer answer-hint" data-correct="true">Ну, скоро уверуешь 🔥</button>
+          <button type="button" class="answer">Смотретрю аниме</button>
+        </div>
+      </div>
+
+      <div class="quiz-screen" data-question="2">
+        <p class="eyebrow">Серьезные вопросы</p>
+        <h2>Сколько раз я терял расудок из-за тебя?</h2>
+        <div class="answers">
+          <button type="button" class="answer answer-hint" data-correct="true">∞</button>
+          <button type="button" class="answer">954984621984621</button>
+          <button type="button" class="answer">!456418974654212</button>
+          <button type="button" class="answer">69</button>
+        </div>
+      </div>
+
+      <div class="quiz-screen quiz-result" data-result="retry">
+        <img class="result-photo" src="photos/6.png">
+        <h2>уверена? давай еще разок</h2>
+        <button type="button" class="retry-button">Вернуться к вопросу</button>
+      </div>
+
+      <div class="quiz-screen quiz-result" data-result="done">
+        <img class="result-photo" src="photos/7.png">
+        <p>Поздравляю тебя с днём рождения. Желаю крепкого здоровья, душевного покоя и той ясности сердца, что помогает идти сквозь любые дни с достоинством и верой в себя. Пусть начальство ценит твой труд и щедро вознаграждает его, а все прошлые, нынешние и грядущие обидчики да будут обречены вкушать манную кашу с комочками, поднятую с пола</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
